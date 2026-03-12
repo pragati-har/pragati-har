@@ -2,8 +2,8 @@
 I'm currently working on learning new technologies<br>I love solving problems through observations and building simple and efficient tools to overcome them!<br>I am currently in my second year of undergraduate degree in Information Technology, and am exploring my way through machines and codebases:)
 
 Projects:
-https://github.com/VaidehiDeshpande07/freelancer-os
-https://medsetu-demo.netlify.app/
+https://decisive-ten.vercel.app/ | https://medsetu-demo.netlify.app/ | https://github.com/VaidehiDeshpande07/freelancer-os
+
 
 
 ## 🌐 Socials:
