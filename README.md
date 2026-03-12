@@ -1,6 +1,10 @@
 # 💫 About Me:
 I'm currently working on learning new technologies<br>I love solving problems through observations and building simple and efficient tools to overcome them!<br>I am currently in my second year of undergraduate degree in Information Technology, and am exploring my way through machines and codebases:)
 
+Projects:
+https://github.com/VaidehiDeshpande07/freelancer-os
+https://medsetu-demo.netlify.app/
+
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/pragatii.exe) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Pragati Harchandani) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/pragati_exe) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:pragatiharchandanii@gmail.com) 
